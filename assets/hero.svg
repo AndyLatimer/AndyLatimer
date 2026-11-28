@@ -1,0 +1,87 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Manuel Pérez — AndyLatimer</title>
+  <desc id="desc">Static recompilation, native PC ports and game systems.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070A0E"/>
+      <stop offset="0.56" stop-color="#0C1218"/>
+      <stop offset="1" stop-color="#111A17"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="96" y1="75" x2="730" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BEF264"/>
+      <stop offset="1" stop-color="#65A30D"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="816" y1="79" x2="1113" y2="287" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDBA74"/>
+      <stop offset="1" stop-color="#EA580C"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="screenClip">
+      <rect x="842" y="103" width="202" height="126" rx="7"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <path d="M0 303C230 248 413 352 628 312C872 267 1011 196 1200 218V360H0V303Z" fill="#84CC16" fill-opacity="0.035"/>
+  <circle cx="1120" cy="30" r="170" fill="#84CC16" fill-opacity="0.04"/>
+  <circle cx="829" cy="335" r="150" fill="#F97316" fill-opacity="0.035"/>
+
+  <g font-family="Consolas, 'Courier New', monospace">
+    <rect x="74" y="62" width="224" height="30" rx="15" fill="#84CC16" fill-opacity="0.12" stroke="#84CC16" stroke-opacity="0.35"/>
+    <circle cx="94" cy="77" r="4" fill="#A3E635" filter="url(#glow)"/>
+    <text x="108" y="82" fill="#D9F99D" font-size="13" font-weight="700" letter-spacing="1.5">SYSTEMS ONLINE</text>
+
+    <text x="74" y="150" fill="#F8FAFC" font-size="51" font-weight="800" letter-spacing="-2">MANUEL PÉREZ</text>
+    <text x="77" y="195" fill="url(#lime)" font-size="28" font-weight="700" letter-spacing="4">// ANDYLATIMER</text>
+
+    <rect x="76" y="228" width="6" height="51" rx="3" fill="#F97316"/>
+    <text x="99" y="248" fill="#CBD5E1" font-size="15" font-weight="600" letter-spacing="1.1">STATIC RECOMPILATION · NATIVE PC PORTS</text>
+    <text x="99" y="274" fill="#94A3B8" font-size="15" letter-spacing="1.1">GRAPHICS · RUNTIMES · GAME PRESERVATION</text>
+
+    <text x="75" y="321" fill="#64748B" font-size="12" letter-spacing="1.2">BUILDING SOFTWARE FOR THE GAMES THAT REFUSE TO STAY IN THE PAST.</text>
+  </g>
+
+  <!-- Abstract handheld / runtime terminal -->
+  <g transform="rotate(-4 950 180)">
+    <rect x="800" y="64" width="314" height="228" rx="26" fill="#0B1016" stroke="url(#orange)" stroke-width="2"/>
+    <rect x="817" y="81" width="280" height="194" rx="18" fill="#111820" stroke="#334155"/>
+    <rect x="842" y="103" width="202" height="126" rx="7" fill="#05080B" stroke="#84CC16" stroke-opacity="0.6"/>
+
+    <g clip-path="url(#screenClip)" font-family="Consolas, 'Courier New', monospace" font-size="11">
+      <rect x="842" y="103" width="202" height="126" fill="#060B09"/>
+      <path d="M842 125H1044M842 147H1044M842 169H1044M842 191H1044M842 213H1044" stroke="#84CC16" stroke-opacity="0.045"/>
+      <text x="855" y="125" fill="#84CC16">andy@lab:~$ ./recompile</text>
+      <text x="855" y="148" fill="#94A3B8">[01] translating code...</text>
+      <text x="855" y="170" fill="#94A3B8">[02] rebuilding runtime...</text>
+      <text x="855" y="192" fill="#94A3B8">[03] testing frames...</text>
+      <text x="855" y="215" fill="#FDBA74">READY — native.exe</text>
+      <rect x="996" y="205" width="7" height="12" fill="#FDBA74">
+        <animate attributeName="opacity" values="1;1;0;0;1" dur="1.1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <circle cx="1071" cy="124" r="8" stroke="#64748B" stroke-width="2"/>
+    <circle cx="1071" cy="124" r="3" fill="#F97316"/>
+    <path d="M1058 168H1084M1071 155V181" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="1071" cy="215" r="11" fill="#111820" stroke="#64748B"/>
+    <path d="M1066 215H1076M1071 210V220" stroke="#84CC16" stroke-width="2" stroke-linecap="round"/>
+    <path d="M829 249H876" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="1060" cy="253" r="4" fill="#84CC16" filter="url(#glow)"/>
+  </g>
+
+  <path d="M1164 82V38H1120" stroke="#84CC16" stroke-opacity="0.4" stroke-width="2"/>
+  <path d="M36 278V322H80" stroke="#F97316" stroke-opacity="0.4" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="358" rx="23" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2"/>
+</svg>
+
