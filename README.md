@@ -10,6 +10,10 @@
 &nbsp;·&nbsp;
 <a href="https://github.com/AndyLatimer?tab=repositories">Proyectos / Projects</a>
 &nbsp;·&nbsp;
+<a href="#live-sites">Webs en línea / Live sites</a>
+&nbsp;·&nbsp;
+<a href="https://www.paypal.com/paypalme/ManuelP795">PayPal.Me ↗</a>
+&nbsp;·&nbsp;
 <a href="mailto:manuelperezardanuy@gmail.com">Contacto / Contact</a>
 
 <br /><br />
@@ -57,6 +61,30 @@ As a passion project, I **restore and modernize classic games** for today's syst
 | [**Estavoz**](https://srharrison-estavoz.static.hf.space)<br />An interactive tool for exploring Spanish voice actors. | [**Coded Arms PC**](https://github.com/AndyLatimer/CodedArmsPC)<br />A custom runtime and modern rendering for a PSP classic. |
 
 </details>
+
+---
+
+<div align="center">
+
+<h3 id="live-sites">🌍 Webs en línea / Live sites</h3>
+
+<a href="https://brumaluz.vercel.app"><strong>Crónicas de Brumaluz ↗</strong></a>
+&nbsp;·&nbsp;
+<a href="https://srharrison-estavoz.static.hf.space"><strong>Estavoz ↗</strong></a>
+
+</div>
+
+<div align="center">
+
+<h3 id="contribution-constellation">🛰️ Constelación de contribuciones / Contribution constellation</h3>
+
+<a href="https://github.com/AndyLatimer?tab=overview">
+<img src="./assets/contributions.gif" width="100%" alt="Animación de un satélite recorriendo el calendario de contribuciones públicas de GitHub" />
+</a>
+
+<sub>Actividad pública de GitHub · Actualizada a diario / Public GitHub activity · Refreshed daily</sub>
+
+</div>
 
 ---
 
