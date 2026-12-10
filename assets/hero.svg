@@ -1,6 +1,6 @@
 <svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Manuel Pérez — AndyLatimer</title>
-  <desc id="desc">Native PC ports, static recompilation and game systems.</desc>
+  <desc id="desc">Frontend web developer, creative web projects and classic game preservation.</desc>
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
@@ -20,7 +20,7 @@
     <text x="74" y="112" fill="#F8FAFC" font-size="49" font-weight="700" letter-spacing="-1.5">MANUEL PÉREZ</text>
     <text x="77" y="158" fill="#A3E635" font-size="22" font-weight="700" letter-spacing="4">ANDYLATIMER</text>
     <rect x="76" y="187" width="420" height="2" fill="url(#accent)"/>
-    <text x="76" y="220" fill="#94A3B8" font-size="13" letter-spacing="1.5">PORTS · RECOMPILATION · GAME SYSTEMS</text>
+    <text x="76" y="220" fill="#94A3B8" font-size="13" letter-spacing="1.5">FRONTEND · WEB · GAME PRESERVATION</text>
   </g>
 
   <g transform="translate(913 73)" stroke-linecap="round" stroke-linejoin="round">
