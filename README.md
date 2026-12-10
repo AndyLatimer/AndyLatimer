@@ -15,8 +15,8 @@
 <br /><br />
 
 <code>🎨 FRONTEND</code>&nbsp;
-<code>🌐 WEB PROJECTS</code>&nbsp;
-<code>🕹️ CLASSIC GAMES</code>
+<code>🌐 PROYECTOS WEB / WEB PROJECTS</code>&nbsp;
+<code>🕹️ JUEGOS CLÁSICOS / CLASSIC GAMES</code>
 
 </div>
 
@@ -27,17 +27,16 @@
 
 <br />
 
-Soy **desarrollador web especializado en frontend**. Me gusta convertir ideas en experiencias digitales cuidadas, intuitivas y con personalidad.
+Soy **desarrollador web especializado en frontend**. Me apasiona crear experiencias digitales claras, rápidas y con personalidad, cuidando tanto los detalles como la experiencia de quien las usa.
 
-Por hobby, **recupero y modernizo videojuegos clásicos** para que vuelvan a disfrutarse en sistemas actuales. También creo proyectos web muy distintos entre sí: desde experiencias interactivas y mundos compartidos hasta herramientas prácticas.
+En mi tiempo libre, **recupero y modernizo videojuegos clásicos** para acercarlos a los sistemas actuales. También doy vida a proyectos web muy distintos: experiencias interactivas, mundos compartidos y herramientas útiles.
 
 ### ✨ Proyectos destacados
 
 | Web y experiencias interactivas | Juegos clásicos, nueva vida |
 |:--|:--|
-| [**Portfolio interactivo**](https://github.com/AndyLatimer/personal-portfolio)<br />Una Nintendo DS en 3D convertida en portfolio web. | [**The Sims Console Complete Collection**](https://github.com/AndyLatimer/SimsConsoleCompleteCollection-PC)<br />Trabajo de PC nativo para cinco juegos de la era de consolas. |
-| [**Crónicas de Brumaluz**](https://github.com/AndyLatimer/brumaluz)<br />Un acogedor mundo medieval compartido, hecho para la web. | [**Coded Arms PC**](https://github.com/AndyLatimer/CodedArmsPC)<br />Runtime propio y renderizado moderno para un clásico de PSP. |
-| [**Estavoz**](https://srharrison-estavoz.static.hf.space)<br />Una herramienta interactiva para descubrir actores de doblaje. | [**Syphon Filter: Dark Mirror PC**](https://github.com/AndyLatimer/SyphonFilterDM-PC)<br />Recompilación estática e investigación de PSP HLE. |
+| [**Crónicas de Brumaluz**](https://github.com/AndyLatimer/brumaluz)<br />Un mundo medieval compartido, acogedor y hecho para la web. | [**The Sims Console Complete Collection**](https://github.com/AndyLatimer/SimsConsoleCompleteCollection-PC)<br />Ports nativos para PC de cinco títulos de consola. |
+| [**Estavoz**](https://srharrison-estavoz.static.hf.space)<br />Una herramienta interactiva para explorar actores de doblaje españoles. | [**Coded Arms PC**](https://github.com/AndyLatimer/CodedArmsPC)<br />Runtime propio y renderizado moderno para un clásico de PSP. |
 
 </details>
 
@@ -46,17 +45,16 @@ Por hobby, **recupero y modernizo videojuegos clásicos** para que vuelvan a dis
 
 <br />
 
-I'm a **frontend-focused web developer** who loves turning ideas into polished, intuitive digital experiences with personality.
+I'm a **frontend-focused web developer** who loves crafting clear, fast, and distinctive digital experiences, right down to the details.
 
-For fun, I **bring classic games back to life** with modern PC ports and preservation work. I also build all kinds of web projects—from interactive experiences and shared worlds to practical tools.
+As a passion project, I **restore and modernize classic games** for today's systems. I also build a wide mix of web projects—from interactive experiences and shared worlds to useful tools.
 
 ### ✨ Featured projects
 
 | Web & interactive experiences | Classic games, reimagined |
 |:--|:--|
-| [**Interactive portfolio**](https://github.com/AndyLatimer/personal-portfolio)<br />A 3D Nintendo DS turned into a web portfolio. | [**The Sims Console Complete Collection**](https://github.com/AndyLatimer/SimsConsoleCompleteCollection-PC)<br />Native PC work for five console-era games. |
-| [**Crónicas de Brumaluz**](https://github.com/AndyLatimer/brumaluz)<br />A cozy shared medieval world built for the web. | [**Coded Arms PC**](https://github.com/AndyLatimer/CodedArmsPC)<br />A custom runtime and modern rendering for a PSP classic. |
-| [**Estavoz**](https://srharrison-estavoz.static.hf.space)<br />An interactive tool for discovering Spanish voice actors. | [**Syphon Filter: Dark Mirror PC**](https://github.com/AndyLatimer/SyphonFilterDM-PC)<br />Static recompilation and PSP HLE research. |
+| [**Crónicas de Brumaluz**](https://github.com/AndyLatimer/brumaluz)<br />A cozy shared medieval world built for the web. | [**The Sims Console Complete Collection**](https://github.com/AndyLatimer/SimsConsoleCompleteCollection-PC)<br />Native PC ports for five console-era titles. |
+| [**Estavoz**](https://srharrison-estavoz.static.hf.space)<br />An interactive tool for exploring Spanish voice actors. | [**Coded Arms PC**](https://github.com/AndyLatimer/CodedArmsPC)<br />A custom runtime and modern rendering for a PSP classic. |
 
 </details>
 
@@ -64,9 +62,10 @@ For fun, I **bring classic games back to life** with modern PC ports and preserv
 
 <div align="center">
 
-### 🧰 My toolbox / Mi caja de herramientas
+### 🧰 Herramientas / Toolbox
 
-<code>HTML</code> · <code>CSS</code> · <code>JavaScript</code> · <code>TypeScript</code> · <code>Three.js</code> · <code>C++</code> · <code>Direct3D</code> · <code>Vulkan</code> · <code>OpenGL</code> · <code>Godot</code>
+<strong>DESARROLLO WEB / WEB DEVELOPMENT:</strong> <code>HTML</code> · <code>CSS</code> · <code>JavaScript</code> · <code>TypeScript</code> · <code>Three.js</code><br />
+<strong>PRESERVACIÓN / PRESERVATION:</strong> <code>C++</code> · <code>Direct3D</code> · <code>Vulkan</code> · <code>OpenGL</code> · <code>Godot</code>
 
 <br /><br />
 
