@@ -5,7 +5,6 @@ from __future__ import annotations
 
 import calendar
 import math
-import random
 import re
 from datetime import date, timedelta
 from html.parser import HTMLParser
@@ -19,12 +18,12 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "assets" / "contributions.gif"
 USERNAME = "AndyLatimer"
 WIDTH = 1200
-HEIGHT = 340
+HEIGHT = 250
 FRAME_COUNT = 48
 CELL_SIZE = 13
 CELL_GAP = 4
 CELL_STEP = CELL_SIZE + CELL_GAP
-GRID_Y = 178
+GRID_Y = 110
 LEVEL_COLORS = (
     (20, 29, 47),
     (27, 74, 67),
@@ -136,15 +135,7 @@ def make_background() -> Image.Image:
                 break
         draw.rectangle((x, 0, x + 3, HEIGHT), fill=color)
 
-    rng = random.Random(2026)
-    for _ in range(68):
-        x = rng.randrange(25, WIDTH - 25)
-        y = rng.choice((rng.randrange(18, 115), rng.randrange(302, 328)))
-        radius = rng.choice((1, 1, 2))
-        draw.ellipse((x - radius, y - radius, x + radius, y + radius), fill=(42, 63, 87))
     draw.rounded_rectangle((1, 1, WIDTH - 2, HEIGHT - 2), radius=25, outline=(54, 72, 96), width=2)
-    draw.line((28, 40, 28, 20, 49, 20), fill=(94, 234, 212), width=2)
-    draw.line((WIDTH - 49, HEIGHT - 20, WIDTH - 28, HEIGHT - 20, WIDTH - 28, HEIGHT - 41), fill=(192, 132, 252), width=2)
     return image
 
 
@@ -165,12 +156,8 @@ def render_frames(levels: dict[date, int], total: int, year: int) -> list[Image.
     grid_start, columns, grid_x = contribution_grid(year)
     grid_height = 7 * CELL_SIZE + 6 * CELL_GAP
     grid_bottom = GRID_Y + grid_height
-    title_font = load_font(31, bold=True)
-    subtitle_font = load_font(15, bold=True)
-    body_font = load_font(12)
-    stat_font = load_font(15, bold=True, mono=True)
+    stat_font = load_font(17, bold=True)
     month_font = load_font(11, bold=True, mono=True)
-    satellite_font = load_font(10, bold=True, mono=True)
     frames: list[Image.Image] = []
 
     for frame_index in range(FRAME_COUNT):
@@ -179,23 +166,12 @@ def render_frames(levels: dict[date, int], total: int, year: int) -> list[Image.
         pulse = 0.78 + 0.22 * math.sin(frame_index * 2 * math.pi / FRAME_COUNT)
         accent = (round(94 * pulse), round(234 * pulse), round(212 * pulse))
 
-        draw.text((66, 34), "CODE CONSTELLATION", font=title_font, fill=(241, 247, 255))
-        draw.text((69, 76), "CONSTELACIÓN DE CÓDIGO", font=subtitle_font, fill=(94, 234, 212))
-        draw.text(
-            (68, 109),
-            "PUBLIC GITHUB CONTRIBUTIONS · CONTRIBUCIONES PÚBLICAS",
-            font=body_font,
-            fill=(137, 157, 181),
-        )
-
-        badge = (884, 42, 1135, 90)
-        draw.rounded_rectangle(badge, radius=18, fill=(17, 29, 47), outline=(62, 87, 113), width=1)
-        draw.text((badge[0] + 17, badge[1] + 15), f"{total:,} CONTRIBUTIONS · {year}", font=stat_font, fill=(230, 242, 255))
+        draw.text((68, 27), f"{total:,} contributions · {year}", font=stat_font, fill=(205, 218, 234))
 
         for month in range(1, 13):
             month_start = date(year, month, 1)
             column = (month_start - grid_start).days // 7
-            draw.text((grid_x + column * CELL_STEP, 140), calendar.month_abbr[month].upper(), font=month_font, fill=(117, 139, 165))
+            draw.text((grid_x + column * CELL_STEP, 79), calendar.month_abbr[month].upper(), font=month_font, fill=(117, 139, 165))
 
         scan_fraction = frame_index / (FRAME_COUNT - 1)
         if scan_fraction <= 0.5:
@@ -240,16 +216,6 @@ def render_frames(levels: dict[date, int], total: int, year: int) -> list[Image.
         draw.line((scan_x - 16, satellite_y, scan_x - 11, satellite_y), fill=(192, 132, 252), width=2)
         draw.line((scan_x + 11, satellite_y, scan_x + 16, satellite_y), fill=(192, 132, 252), width=2)
         draw.ellipse((scan_x - 2, satellite_y + 7, scan_x + 2, satellite_y + 11), fill=(249, 115, 22))
-        draw.text((grid_x, 307), "MENOS / LESS", font=satellite_font, fill=(137, 157, 181))
-        legend_x = grid_x + 98
-        for level, color in enumerate(LEVEL_COLORS):
-            draw.rounded_rectangle(
-                (legend_x + level * 20, 306, legend_x + level * 20 + 13, 319),
-                radius=3,
-                fill=color,
-            )
-        draw.text((legend_x + 112, 307), "MÁS / MORE", font=satellite_font, fill=(137, 157, 181))
-        draw.text((WIDTH - 272, 307), "WEEKLY SCAN · ESCANEO SEMANAL", font=satellite_font, fill=(94, 234, 212))
         frames.append(frame)
 
     return frames
